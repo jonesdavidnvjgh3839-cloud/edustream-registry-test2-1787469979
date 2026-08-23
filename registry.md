@@ -1,1 +1,1 @@
-# Registry\n\n| Dataset | License |
+# Registry\n\n| Dataset | License |\n| A | MIT |
